@@ -149,10 +149,75 @@
       </article>
 
       </section>
+<!--Seccion para seleccionar productos-->
+<div class="category-bar" role="tablist" aria-label="Categorías de productos">
+        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+          <i class="fa-solid fa-shirt" aria-hidden="true"></i> Playeras
+        </button>
+        <button class="category-pill" type="button" data-category="Anillos-de-oro" role="tab" aria-selected="false">
+          <i class="fa-solid fa-pants" aria-hidden="true"></i> Pantalones
+        </button>
+        <button class="category-pill" type="button" data-category="Pulseras" role="tab" aria-selected="false">
+          <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> gorras
+        </button>
+        <button class="category-pill" type="button" data-category="Aretes" role="tab" aria-selected="false">
+          <i class="fa-solid fa-plus" aria-hidden="true"></i> extras
+        </button>
+      </div>
 
+<!--Seccion para el carrito de compras-->
+<div class="xxx-grid" id="xxx-grid"></div>
+
+<!--Seccion para las promociones, ofertas o noticias-->
+<section id="contacto" class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>¡Descubre nuestras últimas promociones!</h2>
+          <p>Registrate para recibir noticias y promociones.</p>
+        </div>
+
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <button class="btn-promos" type="submit">Inscribirme</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+    </section>
+  
 
 </main>
 
+<!-- =========================IMPORTANTE: SECCION DEL CARRO DE COMPRAS==========================-->
+<div class="cart-Veloura" id="cart-Veloura" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-Veloura-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-Veloura" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-Veloura-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
+  
 <!-- Seccion del footer-->
 <footer class="footer-arteurbano">
 <!-- Logo de footer -->
@@ -166,7 +231,7 @@
     <!-- Enlaces -->
     <div class="footer-links">
       <div class="footer-col">
-        <h4>Productos</h4>
+        <h4> Productos</h4>
         <ul>
           <li><a href="#">Catalogo</a></li> <!-- pendiente a enlazar -->
           <li><a href="#">grill</a></li>

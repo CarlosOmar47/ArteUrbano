@@ -98,6 +98,41 @@ body {
   color: #ffffff;
 }
 
+/*configuracion de carro de compras*/
+.cart-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 248, 225, 0.35);
+  background: white;
+  color: black;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: transform 200ms ease, background-color 200ms ease;
+}
+
+
+.cart-trigger:hover {
+  transform: translateY(-1px);
+  background: plum;
+}
+
+
+.cart-trigger__count {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: palegoldenrod;
+  color: var(--cream);
+  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
 
 /* Botón hamburguesa: se muestra solo en móvil. */
 .menu-toggle {
@@ -224,11 +259,28 @@ body {
   width: 100%;
   padding: 0 var(--page-gutter);
   display: grid;
+}
+ /*configuracion del video y imagenes del hero*/
+
+.gallery video,
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.gallery {
+  width: 100%;
+  padding: 0 var(--page-gutter);
+  display: grid;
   /* El panel de video es un poco más ancho que las dos imágenes. */
   grid-template-columns: 1.25fr 1fr 1fr;
   gap: 12px;
   align-items: stretch;
 }
+
 
 
 /* Cada tarjeta funciona como una ventana visual. */
@@ -251,6 +303,8 @@ body {
   display: block;
   object-fit: cover;
   object-position: center;
+
+
   /* Estado inicial: desaturado y un poco oscuro. */
   filter: grayscale(100%) brightness(0.62) contrast(0.95);
   transform: scale(1.015);
@@ -415,6 +469,255 @@ body {
   display: inline-flex;
 }
 
+/* configuracion barra para seleccionar productos*/
+.category-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.75rem;
+  margin-bottom: 2.5rem;
+  background: #ffffff;
+  border: 1px solid rgba(0, 55, 96, 0.12);
+  border-radius: 999px;
+  box-shadow: 0 10px 28px rgba(0, 55, 96, 0.06);
+}
+
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--azul);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+
+.category-pill:hover {
+  background: var(--cream);
+}
+
+
+.category-pill.is-active {
+  background: var(--azul);
+  color: var(--cream);
+}
+
+/* Promociones, ofertas, noticias*/
+
+.newsletter {
+  padding:2rem 0;
+  background:linear-gradient(90deg, var(black) 0%, var(plum) 100%);
+  color: black;
+}
+
+
+.newsletter-inner {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+}
+
+
+.subscribe-form {
+  display:flex;
+  gap:0.5rem;
+}
+
+
+.subscribe-form input {
+  padding:0.6rem 0.8rem;
+  border-radius:8px;
+  border:none;
+  outline:none;
+}
+
+
+.form-message {
+  margin-top:0.6rem;
+}
+
+.btn-promos {
+background: black;
+color: whitesmoke;
+border-radius: 8px;
+border: none;
+display: inline-block;
+padding: 0.75rem 1.5;
+}
+
+.btn-promos {
+background: lightblue;
+color: green;
+}
+
+/* Carro de compras */
+
+.cart-arteurbano {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 22, 38, 0.55);
+  z-index: 40;
+}
+
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(100%, 380px);
+  height: 100vh;
+  background: #ffffff;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 300ms ease;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
+}
+
+
+.cart-drawer.is-open {
+  transform: translateX(0);
+}
+
+
+.cart-arteurbano-header {
+  padding: 1.25rem 1.5rem;
+  background: var(--azul);
+  color: var(--cream);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.cart-close {
+  background: transparent;
+  border: none;
+  color: var(--cream);
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+
+.cart-arteurbano-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+
+.cart-empty {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 2rem;
+  font-size: 0.92rem;
+}
+
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(0, 55, 96, 0.1);
+}
+
+
+.cart-item__info h4 {
+  font-size: 0.95rem;
+  color: var(--azul);
+}
+
+
+.cart-item__info p {
+  font-size: 0.82rem;
+  color: #6b7280;
+}
+
+
+.cart-item__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+
+.qty-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 55, 96, 0.25);
+  background: var(--cream);
+  color: var(--azul);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+.cart-arteurbano-footer {
+  padding: 1.25rem 1.5rem;
+  border-top: 1px solid rgba(0, 55, 96, 0.12);
+  background: var(--cream);
+}
+
+
+.cart-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+}
+
+
+.cart-footer-actions {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0.65rem;
+}
+
+
+.btn-primary,
+.btn-secondary {
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  border: none;
+}
+
+
+.btn-primary {
+  background: var(--azul);
+  color: var(--cream);
+}
+
+
+.btn-secondary {
+  background: #ffffff;
+  color: var(--azul);
+  border: 1px solid rgba(0, 55, 96, 0.25);
+}
+
 /* === FOOTER === */
 .footer-arteurbano {
   background: var(--crema);
@@ -547,3 +850,52 @@ body {
   .footer-col h4 {
     margin-bottom:0.3rem;
   }
+
+  /* configuracion de la barra para seleccionar estilos*/
+  .newsletter {
+  padding:2rem 0;
+  background:linear-gradient(90deg, var(black) 0%, var(plum) 100%);
+  color: black;
+}
+
+
+.newsletter-inner {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+}
+
+
+.subscribe-form {
+  display:flex;
+  gap:0.5rem;
+}
+
+
+.subscribe-form input {
+  padding:0.6rem 0.8rem;
+  border-radius:8px;
+  border:none;
+  outline:none;
+}
+
+
+.form-message {
+  margin-top:0.6rem;
+}
+
+.btn-promos {
+background: black;
+color: whitesmoke;
+border-radius: 8px;
+border: none;
+display: inline-block;
+padding: 0.75rem 1.5;
+}
+
+.btn-promos {
+background: lightblue;
+color: green;
+}
