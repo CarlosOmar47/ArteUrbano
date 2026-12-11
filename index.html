@@ -41,6 +41,14 @@
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
 
+    <!--Icono carrito de compras--> 
+<div class="header-carri"> 
+
+  <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
 
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
@@ -165,8 +173,6 @@
         </button>
       </div>
 
-<!--Seccion para el carrito de compras-->
-<div class="xxx-grid" id="xxx-grid"></div>
 
 <!--Seccion para las promociones, ofertas o noticias-->
 <section id="contacto" class="newsletter">
@@ -178,7 +184,7 @@
 
         <form id="subscribeForm" class="subscribe-form" novalidate>
           <input id="email" type="email" placeholder="Tu correo electrónico" required />
-          <button class="btn-promos" type="submit">Inscribirme</button>
+          <button class="btn-promos" type="submit">Registrarme</button>
         </form>
         <div id="formMessage" class="form-message"></div>
       </div>
@@ -188,12 +194,13 @@
 </main>
 
 <!-- =========================IMPORTANTE: SECCION DEL CARRO DE COMPRAS==========================-->
-<div class="cart-Veloura" id="cart-Veloura" hidden></div>
+<div class="arteurbano" id="arteurbano" hidden></div>
+
 
 
   <!-- Panel lateral (drawer) del carrito de compras -->
   <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
-    <div class="cart-Veloura-header">
+    <div class="cart-arteurbano-header">
       <h3>Tu Pedido</h3>
       <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
@@ -201,12 +208,12 @@
     </div>
 
 
-    <div class="cart-Veloura" id="cart-items">
+    <div class="cart-arteurbano" id="cart-items">
       <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
     </div>
 
 
-    <div class="cart-Veloura-footer">
+    <div class="cart-arteurbano-footer">
       <div class="cart-total-row">
         <span>Total</span>
         <strong id="cart-total">$0 MXN</strong>
