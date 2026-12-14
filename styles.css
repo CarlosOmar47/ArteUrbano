@@ -515,51 +515,55 @@ body {
 /* Promociones, ofertas, noticias*/
 
 .newsletter {
-  padding:2rem 0;
-  background:linear-gradient(90deg, var(black) 0%, var(plum) 100%);
-  color: black;
+  width: 100%;
+  margin-top: 3rem;
+  padding: 2.5rem 2rem;
+  background: linear-gradient(90deg, #707070 0%, #6a0202 100%);
+  color: #ffffff;
 }
-
 
 .newsletter-inner {
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  align-items:center;
-  gap:1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
 }
-
 
 .subscribe-form {
-  display:flex;
-  gap:0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
-
 
 .subscribe-form input {
-  padding:0.6rem 0.8rem;
-  border-radius:8px;
-  border:none;
-  outline:none;
-}
-
-
-.form-message {
-  margin-top:0.6rem;
-}
-
-.btn-promos {
-background: black;
-color: whitesmoke;
-border-radius: 8px;
-border: none;
-display: inline-block;
-padding: 0.75rem 1.5;
+  width: 240px;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #ffffff;
+  color: #111111;
+  font-size: 0.9rem;
 }
 
 .btn-promos {
-background: lightblue;
-color: green;
+  background-color: #1a1125;
+  color: #ffffff;
+  border-radius: 8px;
+  border: none;
+  display: inline-block;
+  padding: 0.85rem 1.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-promos:hover {
+  background-color: #2f1f42;
 }
 
 /* Carro de compras */
@@ -624,7 +628,7 @@ color: green;
 
 .cart-empty {
   text-align: center;
-  color: #6b7280;
+  color: black;
   margin-top: 2rem;
   font-size: 0.92rem;
 }
@@ -898,4 +902,221 @@ padding: 0.75rem 1.5;
 .btn-promos {
 background: lightblue;
 color: green;
+}
+
+.arteurbano-grid {
+   width: min(1100px, calc(100% - 2rem)); 
+   margin: 0 auto 4rem; display: grid; 
+   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+   gap: 1.5rem;
+}
+
+ .product-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 55, 96, 0.12);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 20px rgba(0, 55, 96, 0.06);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 55, 96, 0.12);
+}
+
+
+.product-card__img-wrap {
+  position: relative;
+  width: 100%;
+  height: 190px;
+  background: var(--beige);
+  overflow: hidden;
+}
+
+
+.product-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.product-card__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--azul);
+  color: var(--cream);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+}
+
+
+.product-card__body {
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.5rem;
+}
+
+
+.product-card__title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--azul);
+}
+
+
+.product-card__desc {
+  font-size: 0.85rem;
+  color: #4b5563;
+  line-height: 1.45;
+  flex: 1;
+}
+
+
+.product-card__footer {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(0, 55, 96, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+
+.product-card__price {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--azul);
+}
+
+
+.btn-add-cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--azul);
+  color: var(--cream);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+
+.btn-add-cart:hover {
+  background: var(--amarillo);
+  color: var(--azul);
+}
+
+
+/* Miniatura y botón eliminar dentro del carrito */
+#cart-items.cart-arteurbano {
+  position: relative;
+  margin-top: 16px;
+  padding-top: 12px;
+}
+
+
+
+.cart-item__thumb {
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: var(--beige);
+  
+}
+
+
+.cart-item__info {
+  flex: 1;
+}
+
+
+.cart-remove-btn {
+  background: transparent;
+  border: none;
+  color: #dc2626;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding: 0.35rem;
+  border-radius: 6px;
+  transition: background-color 180ms ease;
+}
+
+
+.cart-remove-btn:hover {
+  background: rgba(220, 38, 38, 0.1);
+}
+
+.cart-drawer,
+.cart-arteurbano,
+#cart-items {
+  background-color: #ffffff;
+}
+
+#cart-items.cart-arteurbano {
+  position: relative;
+  margin-top: 24px;
+  padding: 20px 16px;
+  min-height: 120px;
+}
+
+#cart-items.cart-arteurbano::before,
+#cart-items.cart-arteurbano::after {
+  content: none;
+}
+
+#cart-items p {
+  margin-top: 32px;
+  color: #111111;
+}
+
+aside#cart-drawer.cart-drawer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #ffffff;
+}
+
+#cart-items.cart-arteurbano {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 24px 16px;
+  overflow-y: auto;
+  background-color: #ffffff;
+}
+
+.cart-arteurbano-footer {
+  margin-top: auto;
+  background-color: #ffffff;
+  padding: 16px 20px 24px;
+}
+
+/* Si los botones están dentro de un contenedor en el footer, alinéalos en fila */
+.cart-arteurbano-footer .cart-actions,
+.cart-arteurbano-footer > div:last-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }

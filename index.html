@@ -100,19 +100,19 @@
 
       <!-- Video -->
        <article class="media-card media-cardvideo" data-video-card>
-        <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
-        <video
-          class="media-card media-card-video"
-          data-hover-video
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          poster="img/Video.mp4"
-          aria-label="Video de presentación">
+         <video 
+  class="media-card media-card-video" 
+  data-hover-video 
+  src="img/Video.mp4" 
+  autoplay 
+  muted 
+  loop 
+  playsinline 
+  preload="metadata" 
+  aria-label="Video de presentación">
+</video>
           <source src="img/Video.mp4" type="video/mp4">
           Tu navegador no puede reproducir este video.
-       
         </video>
 
         <!-- Capa oscura que permite leer el texto sobre el video -->
@@ -160,41 +160,24 @@
 <!--Seccion para seleccionar productos-->
 <div class="category-bar" role="tablist" aria-label="Categorías de productos">
         <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
-          <i class="fa-solid fa-shirt" aria-hidden="true"></i> Playeras
+          <i class="fa-solid fa-plus" aria-hidden="true"></i> Todos
         </button>
-        <button class="category-pill" type="button" data-category="Anillos-de-oro" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="Pantalones" role="tab" aria-selected="false">
           <i class="fa-solid fa-pants" aria-hidden="true"></i> Pantalones
         </button>
-        <button class="category-pill" type="button" data-category="Pulseras" role="tab" aria-selected="false">
-          <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> gorras
+        <button class="category-pill" type="button" data-category="Gorras" role="tab" aria-selected="false">
+          <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Gorras
         </button>
-        <button class="category-pill" type="button" data-category="Aretes" role="tab" aria-selected="false">
-          <i class="fa-solid fa-plus" aria-hidden="true"></i> extras
+        <button class="category-pill" type="button" data-category="Playeras" role="tab" aria-selected="false">
+          <i class="fa-solid fa-shirt" aria-hidden="true"></i> Playeras
         </button>
       </div>
-
-
-<!--Seccion para las promociones, ofertas o noticias-->
-<section id="contacto" class="newsletter">
-      <div class="container newsletter-inner">
-        <div>
-          <h2>¡Descubre nuestras últimas promociones!</h2>
-          <p>Registrate para recibir noticias y promociones.</p>
-        </div>
-
-        <form id="subscribeForm" class="subscribe-form" novalidate>
-          <input id="email" type="email" placeholder="Tu correo electrónico" required />
-          <button class="btn-promos" type="submit">Registrarme</button>
-        </form>
-        <div id="formMessage" class="form-message"></div>
-      </div>
-    </section>
   
 
 </main>
 
 <!-- =========================IMPORTANTE: SECCION DEL CARRO DE COMPRAS==========================-->
-<div class="arteurbano" id="arteurbano" hidden></div>
+<div class="arteurbano-grid" id="arteurbano" hidden></div>
 
 
 
@@ -225,6 +208,21 @@
     </div>
   </aside>
   
+<!--Seccion para las promociones, ofertas o noticias-->
+<section id="contacto" class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>¡Descubre nuestras últimas promociones!</h2>
+          <p>Registrate para recibir noticias y promociones.</p>
+        </div>
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <button class="btn-promos" type="submit">Registrarme</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+    </section>
+
 <!-- Seccion del footer-->
 <footer class="footer-arteurbano">
 <!-- Logo de footer -->
