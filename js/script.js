@@ -229,8 +229,26 @@ const catalogoarteurbano = [
       descripcion: "gorra gastada, perfecta para cualquier outfit.",
       precio: 450
     },
-    {
+     {
       id: 5,
+      nombre: "gorros 3x1",
+      categoria: "Gorras",
+      image:"img/gorra5.jpg",
+      etiqueta: "Gorras",
+      descripcion: "gorros perfectos para el frio y el estilo",
+      precio: 550
+    },
+     {
+      id: 6,
+      nombre: "gorra muerta",
+      categoria: "Gorras",
+      image:"img/gorra6.jpg",
+      etiqueta: "Gorras",
+      descripcion: "gorra que duemestra que hasta en la muerte hay estilo",
+      precio: 500
+    },
+    {
+      id: 7,
       nombre: "sudadera agressive",
       categoria: "Playeras",
       image:"img/playera2.jpg",
@@ -239,7 +257,7 @@ const catalogoarteurbano = [
       precio: 600
     },
     {
-      id: 6,
+      id: 8,
       nombre: "Playera Manga larga",
       categoria: "Playeras",
       image:"img/playera1.jpg",
@@ -248,7 +266,7 @@ const catalogoarteurbano = [
       precio: 600
     },
     {
-      id: 7,
+      id: 9,
       nombre: "Playera con drift",
       categoria: "Playeras",
       image: "img/playera3.jpg",
@@ -257,7 +275,7 @@ const catalogoarteurbano = [
       precio: 600
     },
     {
-      id: 8,
+      id: 10,
       nombre: "Playera manga larga blanco y negro",
       categoria: "Playeras",
       image: "img/playera4.jpg",
@@ -267,7 +285,7 @@ const catalogoarteurbano = [
     },
 
     {
-      id: 9,
+      id: 11,
       nombre: "Playera manga larga cafe",
       categoria: "Playeras",
       image: "img/playera5.jpg",
@@ -277,7 +295,7 @@ const catalogoarteurbano = [
     },
 
       {
-      id: 10,
+      id: 12,
       nombre: "Playera manga larga gris",
       categoria: "Playeras",
       image: "img/playera6.jpg",
@@ -287,7 +305,7 @@ const catalogoarteurbano = [
     },
 
       {
-      id: 11,
+      id: 13,
       nombre: "Jersey",
       categoria: "Playeras",
       image: "img/playera7.jpg",
@@ -297,7 +315,7 @@ const catalogoarteurbano = [
     },
 
       {
-      id: 12,
+      id: 14,
       nombre: "Polo Oversize",
       categoria: "Playeras",
       image: "img/playera8.jpg",
@@ -307,7 +325,7 @@ const catalogoarteurbano = [
     },
 
       {
-      id: 13,
+      id: 15,
       nombre: "Playera blanca",
       categoria: "Playeras",
       image: "img/playera9.jpg",
@@ -317,7 +335,7 @@ const catalogoarteurbano = [
     },
 
       {
-      id: 14,
+      id: 16,
       nombre: "Pantalon de mezclilla gris",
       categoria: "Pantalones",
       image: "img/pantalon1.jpg",
@@ -327,7 +345,7 @@ const catalogoarteurbano = [
     },
 
       {
-      id: 15,
+      id: 17,
       nombre: "Pantalon de mezclilla baggy",
       categoria: "Pantalones",
       image: "img/pantalon2.jpg",
@@ -337,7 +355,7 @@ const catalogoarteurbano = [
     },
 
       {
-      id: 16,
+      id: 18,
       nombre: "Pantalon (Pants) de mezclilla",
       categoria: "Pantalones",
       image: "img/pantalon3.jpg",
@@ -347,7 +365,7 @@ const catalogoarteurbano = [
     },
 
       {
-      id: 17,
+      id: 19,
       nombre: "Pantalon negro con cadena incluida",
       categoria: "Pantalones",
       image: "img/pantalon4.jpg",
@@ -357,7 +375,7 @@ const catalogoarteurbano = [
     },
 
       {
-      id: 18,
+      id: 20,
       nombre: "Pantalon de mezclilla con fuego gris",
       categoria: "Pantalones",
       image: "img/pantalon5.jpg",
@@ -365,6 +383,17 @@ const catalogoarteurbano = [
       descripcion: "Pantalon de mezclilla con fuego gris perfecto para cualquier outfit.",
       precio: 850
     },
+
+       {
+      id: 21,
+      nombre: "Pantalon de mgym",
+      categoria: "Pantalones",
+      image: "img/pantalon6.jpg",
+      etiqueta: "Pantalones",
+      descripcion: "el pants perfecto para ir al gym y seguir tirando estilo",
+      precio: 850
+    },
+
 
 
   ];
